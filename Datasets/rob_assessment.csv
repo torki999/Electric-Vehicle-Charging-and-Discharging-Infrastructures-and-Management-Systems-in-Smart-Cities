@@ -1,0 +1,21 @@
+id,study,year,outcome,design,D1_selection,D2_measurement,D3_missing_reporting,D4_comparator,D5_conflict,overall,rationale
+R01,Rempel et al.,2024,A,Field census of connectors,Low,Low,Low,Moderate,Low,Moderate,Complete census of all 657 connectors at all 181 open public DCFC stations in a defined region; pre-specified two-minute functional criterion; two functional definitions reported so comparator choice carries some judgement
+R02,ChargerHelp,2025,A,Session telemetry,Moderate,Low,Moderate,Moderate,Serious,Serious,Chargers under the vendor's own service contracts rather than a random sample; first-time charge success definition proprietary; no dispersion published; vendor commercially interested in charger reliability
+R03,J.D. Power EVX,2021,A,Owner survey,Moderate,Moderate,Moderate,Moderate,Moderate,Moderate,Self-selected owner panel; self-reported and recall-dependent; no dispersion published; visit-level rather than session-level denominator; commercial market research
+R04,J.D. Power EVX,2023,A,Owner survey,Moderate,Moderate,Moderate,Moderate,Moderate,Moderate,As above
+R05,J.D. Power EVX,2025,A,Owner survey,Moderate,Moderate,Moderate,Moderate,Moderate,Moderate,As above
+R06,Seger et al.,2025,B and D,Field data,Low,Low,Moderate,Low,Low,Moderate,Real metered workplace fleet with an explicitly stated convenience-charging comparator; single point estimate with no dispersion reported
+R07,Aoun et al.,2024,B,Simulation,Moderate,Moderate,Moderate,Low,Low,Moderate,Synthetic fleet on a modelled residential substation; outcome is modelled rather than measured; comparator clearly defined
+R08,Alotaibi and Omer,2025,B and D,Simulation,Moderate,Moderate,Moderate,Moderate,Low,Moderate,Simulation in a renewable-rich test system; tariff structure is an input assumption that drives the result
+R09,Bhatti et al.,2026,B and D,Field data,Moderate,Low,Moderate,Moderate,Low,Moderate,Metered public-charger utilisation from a single city; result strongly conditioned on the local tariff spread
+R10,Wohlfarth et al.,2024,B,Field data,Moderate,Low,Moderate,Low,Low,Moderate,Measured campus site; three arms share one site so within-study comparison is clean but external validity is limited
+R11,Rehman et al.,2024,B,Simulation,Serious,Moderate,Low,Moderate,Low,Serious,Three synthetic parking scenarios with no empirical anchor; scenario range reported so dispersion is not imputed
+R12,Fachrizal et al.,2022,D,Simulation,Moderate,Moderate,Low,Low,Low,Moderate,Simulation on a real low-voltage feeder topology; scheme range reported; comparator explicitly uncontrolled charging
+R13,Sadeghian et al.,2022,D,Secondary synthesis,Serious,Serious,Serious,Serious,Low,Serious,"Figure is a secondary synthesis rather than a primary measurement; no traceable baseline,  sample or dispersion; retained because excluding it would narrow an already small family"
+R14,Powell et al.,2025,D,Field data,Low,Low,Moderate,Low,Low,Moderate,Large real-world telematics and tariff dataset; comparator clearly specified; no dispersion reported
+R15,Sagaria et al.,2025,C,Co-simulation,Moderate,Moderate,Low,Low,Low,Moderate,Degradation is modelled rather than measured; scenario range reported; baseline clearly a driving-only duty cycle
+R16,EPRI,2024,C,Controlled experiment,Moderate,Low,Moderate,Low,Serious,Serious,Direct laboratory capacity measurement but on a small vehicle sample; industry consortium report not subject to external peer review
+R17,Uddin et al.,2017,C,Experiment and model,Low,Low,Low,Low,Low,Low,More than fifty long-term ageing experiments underpin the degradation model; baseline and duty cycle both explicit
+R18,Bhoir et al.,2024,C,Controlled experiment,Moderate,Low,Moderate,Low,Low,Moderate,Experimental but a single plug-in hybrid vehicle; annual rates converted to a decade horizon by this review
+R19,Thingvad et al.,2021,C,Empirical fleet,Low,Low,Low,Moderate,Low,Moderate,"Five-year empirical capacity measurement on a ten-vehicle commercial fleet; five-year horizon rescaled to a decade by this review,  which is examined in sensitivity analysis"
+R20,Wang et al.,2016,C,Semiempirical model,Moderate,Moderate,Low,Low,Low,Moderate,Semi-empirical capacity-fade model calibrated to cell data rather than to vehicle measurement; range reported

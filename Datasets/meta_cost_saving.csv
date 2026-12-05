@@ -1,0 +1,7 @@
+id,study,year,frame,evidence,effect_pct,lo_pct,hi_pct,notes
+D1,Seger et al.,2025,Operator,Field data,9.0,,,Workplace fleet; charging cost and emissions reduction vs convenience charging
+D2,Fachrizal et al.,2022,Operator,Simulation,8.5,6.0,11.0,Price-signal method vs uncontrolled charging on low-voltage distribution grids
+D3,Sadeghian et al.,2022,Driver,Review synthesis,30.0,,,Reported efficiency of EV smart charging in reducing charging costs
+D4,Alotaibi and Omer,2025,Driver,Simulation,30.0,,,Dynamic tariff adjustment; user cost savings up to 30 pct
+D5,Bhatti et al.,2026,Operator,Field data,74.0,,,Gothenburg public charger data; smart vs direct charging total cost
+D6,Powell et al.,2025,Driver,Field data,21.5,,,Average potential energy cost reduction for vehicles on time-of-use tariffs

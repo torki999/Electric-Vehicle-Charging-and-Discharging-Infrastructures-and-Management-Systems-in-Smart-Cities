@@ -1,0 +1,6 @@
+id,study,year,modality,region,events,n,rate_pct,notes
+A1,Rempel et al.,2024,Measured,US (SF Bay Area),476,657,72.45,Direct field evaluation of all 657 CCS connectors at 181 open public DCFC stations; connector counted functional if it delivered charge for 2 min
+A2,ChargerHelp,2025,Measured,US (national),68000,100000,68.00,First-time charge success rate across >100000 sessions on 2400 chargers
+A3,J.D. Power EVX,2021,Survey,US (national),5716,6647,86.00,Public Charging Study; 14 pct of owners reported a visit without a successful charge
+A4,J.D. Power EVX,2023,Survey,US (national),11912,15079,79.00,Public Charging Study; 21 pct non-charge visits
+A5,J.D. Power EVX,2025,Survey,US (national),6388,7428,86.00,Public Charging Study; 14 pct non-charge visits

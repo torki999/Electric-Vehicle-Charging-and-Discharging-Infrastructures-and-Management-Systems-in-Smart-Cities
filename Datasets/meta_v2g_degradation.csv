@@ -1,0 +1,7 @@
+id,study,year,method,horizon_yr,effect_pp,lo_pp,hi_pp,notes
+C1,Sagaria et al.,2025,Co-simulation,10,11.5,9.0,14.0,Additional total capacity degradation attributable to V2G over 10 years
+C2,EPRI,2024,Experimental,10,18.0,15.0,21.0,43 pct daily battery energy used for V2G; 15 pct fade EV-only vs 33 pct joint mobility and V2G
+C3,Uddin et al.,2017,Experimental+model,10,-9.1,-12.1,-6.1,Optimal smart-grid-integrated V2G reduced capacity fade relative to driving-only baseline
+C4,Bhoir et al.,2024,Experimental,10,16.5,13.0,20.0,PHEV annual degradation rate rose from 2.18 to 3.83 pct per year with V2G enabled
+C5,Thingvad et al.,2021,Empirical fleet,5,8.9,6.5,11.3,Ten-vehicle commercial fleet 15 h/day frequency regulation; 17.8 pct total fade at 5 yr against a driving-only baseline; scaled to a per-decade equivalent in sensitivity analysis
+C6,Wang et al.,2016,Semi-empirical model,10,1.4,0.4,2.4,Grid discharge at typical charge and discharge power rates has only minor effects relative to driving and calendar ageing

@@ -1,0 +1,9 @@
+id,study,year,strategy,evidence,effect_pct,lo_pct,hi_pct,n_scen,notes
+B1,Seger et al.,2025,Unidirectional,Field data,28.0,,,1,Workplace fleet of a global car manufacturer South East England; smart vs convenience charging
+B2,Aoun et al.,2024,Unidirectional,Simulation,40.8,,,3,Proof-of-Need priority scheduling on a residential distribution substation
+B3,Alotaibi and Omer,2025,Unidirectional,Simulation,23.4,,,4,Dynamic tariff adjustment in renewable-rich smart grid; average peak reduction per station
+B4,Bhatti et al.,2026,Unidirectional,Field data,47.0,,,2,Public charger utilisation data Gothenburg Sweden; smart vs direct charging
+B5,Wohlfarth et al.,2024,Unidirectional,Field data,3.0,,,1,Saarland University campus; PV plus unidirectional smart charging
+B6,Wohlfarth et al.,2024,Bidirectional,Field data,8.1,,,1,Same campus site; bidirectional V2G arm
+B7,Wohlfarth et al.,2024,Bidirectional+BESS,Field data,13.3,,,1,Same campus site; bidirectional plus stationary battery storage
+B8,Rehman et al.,2024,Unidirectional,Simulation,18.2,14.0,22.5,3,Fuzzy-logic weighted coordination across three parking scenarios
