@@ -4,6 +4,8 @@ Supplementary materials:
 
 > T. G. Alghamdi, "Electric Vehicle Charging and Discharging Infrastructures and Management Systems in Smart Cities: Bibliometric Analysis and Meta-Analysis," *Energies* (MDPI), manuscript energies-4562205.
 
+Repository: <https://github.com/torki999/Electric-Vehicle-Charging-and-Discharging-Infrastructures-and-Management-Systems-in-Smart-Cities>
+
 ## Contents
 
 | Item in the paper | Path | Description |

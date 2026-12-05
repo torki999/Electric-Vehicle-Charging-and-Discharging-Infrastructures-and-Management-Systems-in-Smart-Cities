@@ -34,9 +34,28 @@
 
 clear; close all; clc;
 
+% Locate the folder that holds Datasets/ (Supplementary_Materials/ or the
+% root of the GitHub repository).  The script normally sits two levels
+% below it, in Code/matlab, but the current folder is also searched so that
+% the script still runs if it is moved or run from the repository root.
 here = fileparts(mfilename('fullpath'));
 if isempty(here), here = pwd; end
-root    = fullfile(here, '..', '..');      % Supplementary_Materials/
+cand = {fullfile(here, '..', '..'), fullfile(here, '..'), here, ...
+        pwd, fullfile(pwd, '..'), fullfile(pwd, '..', '..')};
+root = '';
+for c = 1:numel(cand)
+    if exist(fullfile(cand{c}, 'Datasets', 'corpus_years.csv'), 'file') == 2
+        root = cand{c};
+        break;
+    end
+end
+if isempty(root)
+    error('ev_meta_main:noData', ...
+         ['Cannot find Datasets/corpus_years.csv.\nKeep the folder ' ...
+          'structure of the repository (Code/matlab next to Datasets) ' ...
+          'and run the script from Code/matlab.\nFolders searched:\n  %s'], ...
+          strjoin(cand, '\n  '));
+end
 dataDir = fullfile(root, 'Datasets');
 figDir  = fullfile(root, 'figures');
 resDir  = fullfile(root, 'results');
@@ -343,13 +362,9 @@ for i = 1:height(Tr)
     robStudy{i} = sprintf('%s %d  [%s]', st{i}, Tr.year(i), ou{i});
 end
 lvl = {'Low', 'Moderate', 'Serious'};
-    function code = j2c(col)
-        if ~iscell(col), col = cellstr(col); end
-        code = zeros(numel(col),1);
-        for q = 1:numel(col)
-            code(q) = find(strcmp(lvl, strtrim(col{q})), 1);
-        end
-    end
+% Judgment text -> code 1/2/3.  An anonymous function is used because a
+% script may not define a function before its last statement.
+j2c = @(col) cellfun(@(c) find(strcmp(lvl, strtrim(c)), 1), cellstr(col));
 Jm = [j2c(Tr.D1_selection), j2c(Tr.D2_measurement), ...
       j2c(Tr.D3_missing_reporting), j2c(Tr.D4_comparator), j2c(Tr.D5_conflict)];
 ov = j2c(Tr.overall);
